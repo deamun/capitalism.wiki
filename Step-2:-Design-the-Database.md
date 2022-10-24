@@ -46,5 +46,6 @@ Now that the ERD has a basic structure outlined, it must be expanded to account 
 
 From this point, the attributes can be added to the ERD (I left them off up to this point to avoid clutter).
 
+![ERD_3NF](https://user-images.githubusercontent.com/37968023/197566525-ec3ed8de-4a84-4a36-ab7d-7e8b1163c806.png)
 
-
+The ERD tool that I used to create these diagrams is slightly limited, in that I don't have the option to include notes or data types, however it is useful in its simplicity and ability to clearly show the iterative nature of designing the database. 
